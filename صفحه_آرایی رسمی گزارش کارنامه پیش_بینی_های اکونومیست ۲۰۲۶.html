@@ -1,0 +1,2008 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>کارنامه پیش‌بینی‌های اکونومیست در سال ۲۰۲۶ | اتاق بازرگانی کرمان</title>
+  <!-- فونت‌های فارسی رسمی: وزیرمتن و نسخ عربی گوگل -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ================= DESIGN TOKENS ================= */
+    :root {
+      --econ-red: #CC141B;
+      --econ-red-dark: #A61016;
+      --econ-cream: #F7F5EE;
+      --econ-cream-soft: #FAF9F4;
+      --navy-deep: #16252E;
+      --chamber-navy: #33486E;
+      --slate-text: #222B33;
+      --muted-text: #566370;
+      --border-light: #DFDCD2;
+      --border-strong: #C9C4B5;
+      --body-font: 'Vazirmatn', Tahoma, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      min-height: 100%;
+      background-color: #262C33;
+      font-family: var(--body-font);
+      color: var(--slate-text);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body.font-classic {
+      --body-font: 'Noto Naskh Arabic', 'B Nazanin', Tahoma, serif;
+    }
+
+    /* ================= CONTROL TOOLBAR (SCREEN ONLY) ================= */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      width: 100%;
+      background: #16252E;
+      border-bottom: 3px solid var(--econ-red);
+      padding: 12px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: 0 6px 22px rgba(0, 0, 0, 0.42);
+      color: #FFFFFF;
+    }
+
+    .toolbar-top-row {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .toolbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .toolbar-badge {
+      background: var(--econ-red);
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 5px 10px;
+      border-radius: 5px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .toolbar-title-group {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .toolbar-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #F3F5F7;
+      line-height: 1.4;
+    }
+
+    .toolbar-sub {
+      font-size: 11px;
+      color: #A7B8C8;
+      margin-top: 1px;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: 'Vazirmatn', Tahoma, sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      border: none;
+      border-radius: 7px;
+      padding: 9px 14px;
+      min-height: 38px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: background-color 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
+      text-decoration: none;
+      white-space: nowrap;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--econ-red);
+      color: #FFFFFF;
+      box-shadow: 0 3px 10px rgba(204, 20, 27, 0.38);
+    }
+
+    .btn-primary:hover {
+      background: var(--econ-red-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-word {
+      background: #1D5A9B;
+      color: #FFFFFF;
+      box-shadow: 0 3px 10px rgba(29, 90, 155, 0.38);
+    }
+
+    .btn-word:hover {
+      background: #15467B;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.1);
+      color: #EDF2F7;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.19);
+      border-color: rgba(255, 255, 255, 0.42);
+    }
+
+    .toolbar-tip {
+      width: 100%;
+      font-size: 11.2px;
+      color: #C3D0DC;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      line-height: 1.6;
+    }
+
+    .toolbar-tip strong {
+      color: #FFFFFF;
+    }
+
+    .hidden-input {
+      display: none;
+    }
+
+    /* ================= STATUS TOAST (NO ALERT) ================= */
+    .toast-banner {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(120px);
+      background: #16252E;
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-right: 4px solid var(--econ-red);
+      padding: 12px 18px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 500;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      z-index: 2000;
+      max-width: min(92vw, 520px);
+      text-align: right;
+      line-height: 1.7;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+
+    .toast-banner.visible {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+      pointer-events: auto;
+    }
+
+    .toast-banner.success {
+      border-right-color: #2E8B57;
+    }
+
+    /* ================= DOCUMENT WORKSPACE ================= */
+    .workspace {
+      width: 100%;
+      padding: 24px 12px 56px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+
+    /* Wrapper used on screen to scale A4 smoothly inside narrow preview panes */
+    .page-scaler {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      flex-shrink: 0;
+    }
+
+    /* ================= A4 PAGE SHEET ================= */
+    .page {
+      width: 210mm;
+      height: 297mm;
+      background: #FFFFFF;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.48);
+      display: flex;
+      flex-direction: column;
+      transform-origin: top center;
+      flex-shrink: 0;
+      page-break-after: always;
+      break-after: page;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    /* ================= PAGE 1: OFFICIAL COVER ================= */
+    .cover-page {
+      background-color: var(--econ-cream);
+      padding: 0;
+    }
+
+    .cover-uploaded-img {
+      display: none;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .cover-page.has-custom-cover .cover-built-in {
+      display: none;
+    }
+
+    .cover-page.has-custom-cover .cover-uploaded-img {
+      display: block;
+    }
+
+    .cover-built-in {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    /* Top Economist Crimson Banner */
+    .cover-top-bar {
+      background-color: var(--econ-red);
+      height: 31mm;
+      display: flex;
+      align-items: stretch;
+      justify-content: space-between;
+      padding: 0;
+      margin-top: 8mm;
+      position: relative;
+    }
+
+    .cover-bar-right {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 0 12mm 0 8mm;
+      color: #FFFFFF;
+    }
+
+    .cover-bar-fa {
+      font-size: 13.5pt;
+      font-weight: 700;
+      letter-spacing: -0.1px;
+      margin-bottom: 3px;
+    }
+
+    .cover-bar-en {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 10pt;
+      letter-spacing: 1.2px;
+      opacity: 0.95;
+      direction: ltr;
+      text-align: right;
+    }
+
+    .cover-bar-logo-box {
+      width: 48mm;
+      border-right: 3px solid var(--econ-cream);
+      border-left: 3px solid var(--econ-cream);
+      margin-left: 8mm;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #FFFFFF;
+      font-family: Georgia, 'Times New Roman', serif;
+      line-height: 1.05;
+      padding: 0 4mm;
+      flex-shrink: 0;
+    }
+
+    .cover-bar-logo-box .the-word {
+      font-size: 17pt;
+      font-weight: 700;
+    }
+
+    .cover-bar-logo-box .econ-word {
+      font-size: 20pt;
+      font-weight: 700;
+      letter-spacing: -0.4px;
+    }
+
+    /* Cover Title Area */
+    .cover-hero {
+      text-align: center;
+      padding: 13mm 16mm 4mm;
+    }
+
+    .cover-main-title {
+      font-family: 'Vazirmatn', sans-serif;
+      font-size: 36pt;
+      font-weight: 900;
+      color: var(--navy-deep);
+      line-height: 1.32;
+      letter-spacing: -0.5px;
+    }
+
+    .cover-main-title .year-accent {
+      color: var(--econ-red);
+      display: inline-block;
+    }
+
+    .cover-subtitle {
+      font-family: 'Vazirmatn', sans-serif;
+      font-size: 13pt;
+      font-weight: 700;
+      color: #23333D;
+      margin-top: 5mm;
+    }
+
+    /* Cover Editorial Graphic */
+    .cover-graphic-wrap {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2mm 14mm;
+    }
+
+    .cover-graphic-wrap svg {
+      width: 158mm;
+      max-height: 106mm;
+      height: auto;
+      filter: drop-shadow(0 6px 14px rgba(22, 37, 46, 0.08));
+    }
+
+    /* Cover Footer (Kerman Chamber Logo replaces the 3 bottom lines) */
+    .cover-footer {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2mm 18mm 11mm;
+    }
+
+    .cover-logo-slot {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2.2mm;
+      text-align: center;
+      max-width: 118mm;
+    }
+
+    .cover-logo-slot img {
+      max-width: 82mm;
+      max-height: 46mm;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .cover-logo-org {
+      font-family: 'Vazirmatn', sans-serif;
+      font-size: 12pt;
+      font-weight: 800;
+      color: var(--chamber-navy);
+      line-height: 1.4;
+    }
+
+    .cover-logo-dept {
+      font-family: 'Vazirmatn', sans-serif;
+      font-size: 10pt;
+      font-weight: 600;
+      color: var(--chamber-navy);
+      opacity: 0.92;
+    }
+
+    /* ================= INNER PAGES LAYOUT ================= */
+    .inner-page {
+      padding: 15mm 19mm 14mm 19mm;
+      background: #FFFFFF;
+    }
+
+    /* Top crimson & navy thin accent strip on every inner page */
+    .inner-page::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3.2mm;
+      background: linear-gradient(90deg, var(--chamber-navy) 0%, var(--chamber-navy) 28%, var(--econ-red) 28%, var(--econ-red) 100%);
+    }
+
+    /* Page 2 Official Institutional Letterhead (Text-only; logo moved to cover) */
+    .letterhead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 5mm;
+      margin-bottom: 6.5mm;
+      border-bottom: 2px solid var(--chamber-navy);
+      position: relative;
+      gap: 6mm;
+    }
+
+    .letterhead::after {
+      content: "";
+      position: absolute;
+      bottom: -4.5px;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: var(--econ-red);
+    }
+
+    .chamber-identity {
+      display: flex;
+      align-items: center;
+    }
+
+    .chamber-text {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5mm;
+    }
+
+    .chamber-org {
+      font-family: 'Vazirmatn', sans-serif;
+      font-size: 11.5pt;
+      font-weight: 800;
+      color: var(--chamber-navy);
+      line-height: 1.3;
+    }
+
+    .chamber-dept {
+      font-family: 'Vazirmatn', sans-serif;
+      font-size: 9.5pt;
+      font-weight: 600;
+      color: var(--muted-text);
+    }
+
+    .report-badge-box {
+      text-align: left;
+      border-right: 2.5px solid var(--econ-red);
+      padding-right: 4mm;
+    }
+
+    .report-badge-kicker {
+      font-family: 'Vazirmatn', sans-serif;
+      font-size: 8pt;
+      font-weight: 700;
+      color: var(--econ-red);
+      margin-bottom: 1mm;
+    }
+
+    .report-badge-title {
+      font-family: 'Vazirmatn', sans-serif;
+      font-size: 9.5pt;
+      font-weight: 800;
+      color: var(--navy-deep);
+      line-height: 1.45;
+    }
+
+    /* Running Header for Pages 3 & 4 */
+    .running-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 3.2mm;
+      margin-bottom: 7mm;
+      border-bottom: 1px solid var(--border-strong);
+      font-family: 'Vazirmatn', sans-serif;
+      font-size: 8.5pt;
+      color: var(--muted-text);
+      gap: 4mm;
+    }
+
+    .running-header-right {
+      display: flex;
+      align-items: center;
+      gap: 2.5mm;
+      font-weight: 700;
+      color: var(--chamber-navy);
+    }
+
+    .running-header-dot {
+      width: 6px;
+      height: 6px;
+      background: var(--econ-red);
+      border-radius: 1px;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .running-header-left {
+      font-weight: 600;
+      color: var(--navy-deep);
+      white-space: nowrap;
+    }
+
+    /* Document Body Container */
+    .page-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Executive Intro Callout Box (Page 2 Opening Paragraph) */
+    .intro-callout {
+      background-color: var(--econ-cream-soft);
+      border: 1px solid var(--border-light);
+      border-right: 4px solid var(--econ-red);
+      border-radius: 4px 0 0 4px;
+      padding: 4.8mm 5.5mm;
+      margin-bottom: 7mm;
+    }
+
+    .intro-callout p {
+      margin-bottom: 0;
+      font-weight: 500;
+      color: var(--navy-deep);
+    }
+
+    /* Formal Section Headings */
+    .section-heading {
+      display: flex;
+      align-items: center;
+      gap: 3mm;
+      margin-top: 2mm;
+      margin-bottom: 4.5mm;
+      padding-bottom: 2.2mm;
+      border-bottom: 1.5px solid #EAE7DE;
+    }
+
+    .section-heading.spaced-top {
+      margin-top: 6.5mm;
+    }
+
+    .section-num {
+      background-color: var(--econ-red);
+      color: #FFFFFF;
+      font-family: 'Vazirmatn', sans-serif;
+      font-size: 9pt;
+      font-weight: 800;
+      width: 6.8mm;
+      height: 6.8mm;
+      border-radius: 2px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .section-heading h2 {
+      font-family: 'Vazirmatn', sans-serif;
+      font-size: 12pt;
+      font-weight: 800;
+      color: var(--navy-deep);
+      line-height: 1.45;
+    }
+
+    /* Body Paragraphs */
+    .body-text {
+      font-family: var(--body-font);
+      font-size: 9.9pt;
+      line-height: 1.94;
+      text-align: justify;
+      color: var(--slate-text);
+      margin-bottom: 4mm;
+    }
+
+    body.font-classic .body-text {
+      font-size: 10.4pt;
+      line-height: 1.86;
+    }
+
+    .body-text:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Page 3 Compact Fit (Sections 2 & 3 complete with zero clipping) */
+    .page-compact .running-header {
+      margin-bottom: 5mm;
+    }
+
+    .page-compact .section-heading {
+      margin-top: 0.5mm;
+      margin-bottom: 3.4mm;
+      padding-bottom: 1.8mm;
+    }
+
+    .page-compact .section-heading.spaced-top {
+      margin-top: 4.8mm;
+    }
+
+    .page-compact .body-text {
+      font-size: 9.7pt;
+      line-height: 1.8;
+      margin-bottom: 3.1mm;
+    }
+
+    .page-compact .body-text:last-child {
+      margin-bottom: 0;
+    }
+
+    body.font-classic .page-compact .body-text {
+      font-size: 9.7pt;
+      line-height: 1.72;
+    }
+
+    /* Page 4 Balanced Executive Lessons Layout (Section 4 only) */
+    .page-lessons .section-heading {
+      margin-top: 3mm;
+      margin-bottom: 6mm;
+      padding-bottom: 3mm;
+    }
+
+    .page-lessons .section-heading h2 {
+      font-size: 13pt;
+    }
+
+    .page-lessons .section-num {
+      width: 7.5mm;
+      height: 7.5mm;
+      font-size: 9.5pt;
+    }
+
+    .lessons-lead {
+      background-color: var(--econ-cream-soft);
+      border: 1px solid var(--border-light);
+      border-right: 4px solid var(--chamber-navy);
+      border-radius: 4px 0 0 4px;
+      padding: 4.5mm 5.5mm;
+      margin-bottom: 7.5mm;
+    }
+
+    .lessons-lead .body-text {
+      margin-bottom: 0;
+      font-size: 10.2pt;
+      font-weight: 600;
+      color: var(--navy-deep);
+      line-height: 1.95;
+    }
+
+    /* Styled Lessons List (Page 4 - 100% Verbatim Text) */
+    .lessons-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 4mm;
+      margin-top: 2mm;
+    }
+
+    .page-lessons .lessons-stack {
+      gap: 7.5mm;
+      margin-top: 1.5mm;
+    }
+
+    .lesson-card {
+      background: #FCFBF8;
+      border: 1px solid #E6E2D6;
+      border-right: 3.5px solid var(--chamber-navy);
+      border-radius: 4px 0 0 4px;
+      padding: 4mm 5mm;
+      display: flex;
+      align-items: flex-start;
+      gap: 3.8mm;
+    }
+
+    .page-lessons .lesson-card {
+      padding: 7.5mm 6.5mm;
+      gap: 4.8mm;
+      border-right-width: 4.5px;
+      border-radius: 5px 0 0 5px;
+      box-shadow: 0 2px 10px rgba(22, 37, 46, 0.04);
+    }
+
+    .lesson-index {
+      font-family: 'Vazirmatn', sans-serif;
+      font-size: 9.5pt;
+      font-weight: 800;
+      color: var(--econ-red);
+      background: #F4EFE6;
+      border: 1px solid #E3DCCE;
+      border-radius: 3px;
+      width: 7.5mm;
+      height: 7.5mm;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1.5mm;
+    }
+
+    .page-lessons .lesson-index {
+      width: 10mm;
+      height: 10mm;
+      font-size: 11pt;
+      margin-top: 1mm;
+    }
+
+    .lesson-card .body-text {
+      margin-bottom: 0;
+      flex: 1;
+    }
+
+    .page-lessons .lesson-card .body-text {
+      font-size: 10.2pt;
+      line-height: 2.12;
+    }
+
+    body.font-classic .page-lessons .lesson-card .body-text,
+    body.font-classic .page-lessons .lessons-lead .body-text {
+      font-size: 10.7pt;
+      line-height: 1.98;
+    }
+
+    body.font-classic .body-text {
+      font-size: 10.8pt;
+      line-height: 1.88;
+    }
+
+    .body-text:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Styled Lessons List (Page 4 - 100% Verbatim Text) */
+    .lessons-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 4mm;
+      margin-top: 2mm;
+    }
+
+    .lesson-card {
+      background: #FCFBF8;
+      border: 1px solid #E6E2D6;
+      border-right: 3.5px solid var(--chamber-navy);
+      border-radius: 4px 0 0 4px;
+      padding: 4mm 5mm;
+      display: flex;
+      align-items: flex-start;
+      gap: 3.8mm;
+    }
+
+    .lesson-index {
+      font-family: 'Vazirmatn', sans-serif;
+      font-size: 9.5pt;
+      font-weight: 800;
+      color: var(--econ-red);
+      background: #F4EFE6;
+      border: 1px solid #E3DCCE;
+      border-radius: 3px;
+      width: 7.5mm;
+      height: 7.5mm;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1.5mm;
+    }
+
+    .lesson-card .body-text {
+      margin-bottom: 0;
+      flex: 1;
+    }
+
+    /* Page Footer */
+    .page-footer {
+      margin-top: auto;
+      padding-top: 3.5mm;
+      border-top: 1px solid var(--border-strong);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: 'Vazirmatn', sans-serif;
+      font-size: 8pt;
+      color: var(--muted-text);
+      gap: 4mm;
+    }
+
+    .page-footer-org {
+      font-weight: 500;
+      color: var(--muted-text);
+    }
+
+    .page-number-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.5mm;
+      font-weight: 600;
+      color: var(--navy-deep);
+      white-space: nowrap;
+    }
+
+    .page-number-box {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 5.5mm;
+      height: 5.5mm;
+      padding: 0 1.2mm;
+      background: var(--chamber-navy);
+      color: #FFFFFF;
+      font-size: 8pt;
+      font-weight: 700;
+      border-radius: 2px;
+    }
+
+    /* ================= RESPONSIVE TOOLBAR ON NARROW SCREENS ================= */
+    @media (max-width: 640px) {
+      .toolbar {
+        padding: 10px 12px;
+      }
+      .toolbar-actions {
+        width: 100%;
+      }
+      .btn {
+        font-size: 11.5px;
+        padding: 8px 11px;
+        flex: 1 1 auto;
+      }
+    }
+
+    /* ================= PRINT / PDF EXPORT STYLES ================= */
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      html, body {
+        background: #FFFFFF !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: visible !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .toolbar,
+      .toast-banner {
+        display: none !important;
+      }
+
+      .workspace {
+        display: block !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        gap: 0 !important;
+      }
+
+      .page-scaler {
+        display: block !important;
+        width: auto !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+
+      .page {
+        width: 210mm !important;
+        height: 297mm !important;
+        margin: 0 !important;
+        box-shadow: none !important;
+        transform: none !important;
+        page-break-after: always !important;
+        break-after: page !important;
+      }
+
+      .page:last-child {
+        page-break-after: auto !important;
+        break-after: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== CONTROL TOOLBAR (ALL EXPORT BUTTONS) ==================== -->
+  <header class="toolbar" role="toolbar" aria-label="ابزارهای خروجی و تنظیمات گزارش">
+    <div class="toolbar-top-row">
+      <div class="toolbar-brand">
+        <span class="toolbar-badge">A4 رسمی</span>
+        <div class="toolbar-title-group">
+          <div class="toolbar-title">کارنامه پیش‌بینی‌های اکونومیست در سال ۲۰۲۶</div>
+          <div class="toolbar-sub">۴ صفحه استاندارد • بدون تغییر در متن اصلی</div>
+        </div>
+      </div>
+
+      <div class="toolbar-actions">
+        <!-- PDF Export Button -->
+        <button type="button" class="btn btn-primary" onclick="exportPDF()" title="ذخیره به‌صورت PDF آماده چاپ">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9V2h12v7"></path>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span>دریافت PDF رسمی</span>
+        </button>
+
+        <!-- Word Export Button -->
+        <button type="button" class="btn btn-word" onclick="exportWord()" title="دانلود نسخه قابل ویرایش Word">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <path d="M12 18v-6"></path>
+            <path d="m9 15 3 3 3-3"></path>
+          </svg>
+          <span>دانلود فایل Word (.doc)</span>
+        </button>
+
+        <!-- Replace Cover Image Button -->
+        <button type="button" class="btn btn-outline" onclick="triggerUpload('coverInput')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+            <polyline points="21 15 16 10 5 21"></polyline>
+          </svg>
+          <span>جایگزینی تصویر جلد اصلی</span>
+        </button>
+
+        <!-- Replace Chamber Logo Button -->
+        <button type="button" class="btn btn-outline" onclick="triggerUpload('logoInput')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 8v8"></path>
+            <path d="M8 12h8"></path>
+          </svg>
+          <span>جایگزینی لوگوی اتاق</span>
+        </button>
+
+        <!-- Font Switch Button -->
+        <button type="button" class="btn btn-outline" id="fontToggleBtn" onclick="toggleFont()">
+          فونت: وزیرمتن (رسمی مدرن)
+        </button>
+      </div>
+    </div>
+
+    <div class="toolbar-tip">
+      <span>راهنمای <strong>PDF</strong>: در پنجره چاپ گزینه <strong>Save as PDF</strong>، اندازه <strong>A4</strong>، حاشیه <strong>None</strong> و تیک <strong>Background graphics</strong> را فعال کنید.</span>
+      <span>اگر در پیش‌نمایش داخلی دانلود/چاپ مسدود شد، کد را با نام <strong>report.html</strong> ذخیره و در Chrome/Edge باز کنید.</span>
+    </div>
+
+    <!-- Hidden File Inputs for Custom Images -->
+    <input type="file" id="coverInput" class="hidden-input" accept="image/*" onchange="handleCoverUpload(event)" />
+    <input type="file" id="logoInput" class="hidden-input" accept="image/*" onchange="handleLogoUpload(event)" />
+  </header>
+
+  <!-- Inline Notification Toast -->
+  <div id="toastBanner" class="toast-banner" role="status" aria-live="polite"></div>
+
+  <!-- ==================== DOCUMENT WORKSPACE (4 A4 PAGES) ==================== -->
+  <div class="workspace" id="workspace">
+
+    <!-- ==================== PAGE 1: OFFICIAL COVER ==================== -->
+    <div class="page-scaler">
+      <section class="page cover-page" id="coverPage">
+        <!-- Uploaded custom full-page cover preview -->
+        <img id="customCoverPreview" class="cover-uploaded-img" alt="طرح جلد سفارشی گزارش" />
+
+        <!-- Built-in Official Vector Cover matching the Economist style -->
+        <div class="cover-built-in">
+          <!-- Economist Crimson Top Header Bar -->
+          <div class="cover-top-bar">
+            <div class="cover-bar-right">
+              <div class="cover-bar-fa">گزارش ارزیابی | بررسی عملکرد پیش‌بینی‌های سال ۲۰۲۶</div>
+              <div class="cover-bar-en">2026 PREDICTIONS REPORT CARD</div>
+            </div>
+            <div class="cover-bar-logo-box" aria-label="The Economist">
+              <span class="the-word">The</span>
+              <span class="econ-word">Economist</span>
+            </div>
+          </div>
+
+          <!-- Cover Main Title & Subtitle -->
+          <div class="cover-hero">
+            <h1 class="cover-main-title">
+              کارنامه<br />
+              پیش‌بینی‌های اکونومیست<br />
+              در سال <span class="year-accent">۲۰۲۶</span>
+            </h1>
+            <p class="cover-subtitle">ارزیابی میزان تحقق، صحت‌سنجی و تحلیل عملکرد پیش‌بینی‌های سال گذشته</p>
+          </div>
+
+          <!-- Editorial Vector Illustration (Magnifying Glass, Globe, Checklists, Charts) -->
+          <div class="cover-graphic-wrap">
+            <svg viewBox="0 0 600 385" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="تصویر تحلیلی ارزیابی پیش‌بینی‌های جهانی">
+              <!-- Soft warm circular backdrop -->
+              <circle cx="300" cy="198" r="152" fill="#EFE8D9" opacity="0.72" />
+              <ellipse cx="300" cy="336" rx="185" ry="14" fill="#E3DAC8" opacity="0.65" />
+
+              <!-- Left Clipboard (Checklist) -->
+              <g transform="translate(88, 72) rotate(-14)">
+                <rect x="0" y="14" width="112" height="156" rx="9" fill="#C94E3E" stroke="#1E2B34" stroke-width="2.6" />
+                <rect x="9" y="24" width="94" height="136" rx="4" fill="#FAF8F2" stroke="#1E2B34" stroke-width="2" />
+                <!-- Metallic clip -->
+                <rect x="34" y="4" width="44" height="18" rx="4" fill="#B8C2C8" stroke="#1E2B34" stroke-width="2.2" />
+                <circle cx="56" cy="10" r="3" fill="#FAF8F2" stroke="#1E2B34" stroke-width="1.5" />
+                <!-- Checklist items -->
+                <g stroke="#1E2B34" stroke-width="1.8" fill="none">
+                  <rect x="19" y="42" width="15" height="15" rx="2" fill="#FFFFFF" />
+                  <path d="M22 49 L27 54 L36 42" stroke="#2D8A56" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                  <line x1="42" y1="49" x2="88" y2="49" stroke="#687682" stroke-width="3" stroke-linecap="round" />
+
+                  <rect x="19" y="69" width="15" height="15" rx="2" fill="#FFFFFF" />
+                  <path d="M22 76 L27 81 L36 69" stroke="#2D8A56" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                  <line x1="42" y1="76" x2="82" y2="76" stroke="#687682" stroke-width="3" stroke-linecap="round" />
+
+                  <rect x="19" y="96" width="15" height="15" rx="2" fill="#FFFFFF" />
+                  <path d="M22 103 L27 108 L36 96" stroke="#2D8A56" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                  <line x1="42" y1="103" x2="86" y2="103" stroke="#687682" stroke-width="3" stroke-linecap="round" />
+
+                  <rect x="19" y="123" width="15" height="15" rx="2" fill="#FFFFFF" />
+                  <line x1="42" y1="130" x2="78" y2="130" stroke="#9AA5B0" stroke-width="3" stroke-linecap="round" />
+                </g>
+              </g>
+
+              <!-- Wooden Evaluation Stamp -->
+              <g transform="translate(178, 86) rotate(-32)">
+                <ellipse cx="18" cy="60" rx="22" ry="7" fill="#7D4F32" stroke="#1E2B34" stroke-width="2.2" />
+                <rect x="2" y="48" width="32" height="12" rx="3" fill="#A06B46" stroke="#1E2B34" stroke-width="2.2" />
+                <path d="M10 48 C10 34, 12 24, 12 18 C6 15, 7 3, 18 3 C29 3, 30 15, 24 18 C24 24, 26 34, 26 48 Z" fill="#B97D53" stroke="#1E2B34" stroke-width="2.2" />
+              </g>
+
+              <!-- Right Clipboard (Bar + Trend Chart) -->
+              <g transform="translate(382, 58) rotate(13)">
+                <rect x="0" y="14" width="120" height="158" rx="9" fill="#C48F5F" stroke="#1E2B34" stroke-width="2.6" />
+                <rect x="9" y="24" width="102" height="138" rx="4" fill="#FAF8F2" stroke="#1E2B34" stroke-width="2" />
+                <!-- Clip -->
+                <rect x="38" y="4" width="44" height="18" rx="4" fill="#B8C2C8" stroke="#1E2B34" stroke-width="2.2" />
+                <circle cx="60" cy="10" r="3" fill="#FAF8F2" stroke="#1E2B34" stroke-width="1.5" />
+                <!-- Grid lines -->
+                <g stroke="#DFD9CB" stroke-width="1.2">
+                  <line x1="18" y1="62" x2="100" y2="62" />
+                  <line x1="18" y1="88" x2="100" y2="88" />
+                  <line x1="18" y1="114" x2="100" y2="114" />
+                </g>
+                <!-- Bar chart -->
+                <rect x="24" y="114" width="10" height="24" fill="#5D8099" stroke="#1E2B34" stroke-width="1.4" />
+                <rect x="39" y="98" width="10" height="40" fill="#2D8A56" stroke="#1E2B34" stroke-width="1.4" />
+                <rect x="54" y="106" width="10" height="32" fill="#CC3E38" stroke="#1E2B34" stroke-width="1.4" />
+                <rect x="69" y="84" width="10" height="54" fill="#2D8A56" stroke="#1E2B34" stroke-width="1.4" />
+                <rect x="84" y="70" width="10" height="68" fill="#33486E" stroke="#1E2B34" stroke-width="1.4" />
+                <!-- Trend line -->
+                <polyline points="22,102 44,82 62,92 92,46" fill="none" stroke="#CC141B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+                <polygon points="92,40 85,51 98,50" fill="#CC141B" />
+              </g>
+
+              <!-- Newspaper (Bottom Left) -->
+              <g transform="translate(86, 224) rotate(-20)">
+                <rect x="0" y="0" width="106" height="86" rx="3" fill="#EAE4D5" stroke="#1E2B34" stroke-width="2.4" />
+                <rect x="8" y="8" width="90" height="70" fill="#FCFBF7" stroke="#1E2B34" stroke-width="1.6" />
+                <text x="53" y="25" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#16252E" text-anchor="middle">NEWS</text>
+                <line x1="16" y1="31" x2="90" y2="31" stroke="#16252E" stroke-width="1.6" />
+                <rect x="16" y="38" width="32" height="28" fill="#C9D3DC" stroke="#1E2B34" stroke-width="1.4" />
+                <g stroke="#687682" stroke-width="2">
+                  <line x1="54" y1="40" x2="88" y2="40" />
+                  <line x1="54" y1="48" x2="88" y2="48" />
+                  <line x1="54" y1="56" x2="82" y2="56" />
+                  <line x1="54" y1="64" x2="86" y2="64" />
+                  <line x1="16" y1="72" x2="86" y2="72" />
+                </g>
+              </g>
+
+              <!-- Bottom Left Trend Card -->
+              <g transform="translate(154, 246) rotate(-7)">
+                <rect x="0" y="0" width="104" height="82" rx="4" fill="#FFFFFF" stroke="#1E2B34" stroke-width="2.2" />
+                <line x1="12" y1="68" x2="94" y2="68" stroke="#1E2B34" stroke-width="1.8" />
+                <line x1="12" y1="14" x2="12" y2="68" stroke="#1E2B34" stroke-width="1.8" />
+                <polyline points="18,54 35,44 50,52 68,26 86,18" fill="none" stroke="#2D8A56" stroke-width="2.6" />
+                <polyline points="18,40 36,52 54,32 70,42 86,28" fill="none" stroke="#CC141B" stroke-width="2.4" />
+                <rect x="24" y="56" width="8" height="12" fill="#4E738E" />
+                <rect x="44" y="50" width="8" height="18" fill="#C94E3E" />
+                <rect x="64" y="42" width="8" height="26" fill="#2D8A56" />
+              </g>
+
+              <!-- Right Bottom Checklist Sheet -->
+              <g transform="translate(384, 210) rotate(-14)">
+                <rect x="0" y="0" width="110" height="128" rx="6" fill="#FFFFFF" stroke="#1E2B34" stroke-width="2.4" />
+                <rect x="0" y="0" width="110" height="18" rx="5" fill="#C94E3E" stroke="#1E2B34" stroke-width="2.2" />
+                <g stroke="#1E2B34" stroke-width="1.8" fill="none">
+                  <rect x="18" y="34" width="14" height="14" rx="2" />
+                  <path d="M21 41 L25 45 L33 34" stroke="#2D8A56" stroke-width="2.8" stroke-linecap="round" />
+                  <line x1="40" y1="41" x2="90" y2="41" stroke="#687682" stroke-width="3" stroke-linecap="round" />
+
+                  <rect x="18" y="60" width="14" height="14" rx="2" />
+                  <path d="M21 67 L25 71 L33 60" stroke="#2D8A56" stroke-width="2.8" stroke-linecap="round" />
+                  <line x1="40" y1="67" x2="84" y2="67" stroke="#687682" stroke-width="3" stroke-linecap="round" />
+
+                  <rect x="18" y="86" width="14" height="14" rx="2" />
+                  <line x1="40" y1="93" x2="88" y2="93" stroke="#9AA5B0" stroke-width="3" stroke-linecap="round" />
+                </g>
+              </g>
+
+              <!-- Small Stopwatch (Top Center-Right) -->
+              <g transform="translate(342, 46)">
+                <rect x="16" y="-4" width="12" height="6" rx="1.5" fill="#B8C2C8" stroke="#1E2B34" stroke-width="1.8" />
+                <circle cx="22" cy="24" r="21" fill="#FAF8F2" stroke="#1E2B34" stroke-width="2.2" />
+                <path d="M22 24 L22 9 A15 15 0 0 1 35 16 Z" fill="#CC141B" opacity="0.28" />
+                <line x1="22" y1="24" x2="22" y2="12" stroke="#1E2B34" stroke-width="2.2" stroke-linecap="round" />
+                <line x1="22" y1="24" x2="32" y2="18" stroke="#CC141B" stroke-width="2.2" stroke-linecap="round" />
+                <circle cx="22" cy="24" r="2.6" fill="#1E2B34" />
+              </g>
+
+              <!-- Small Wall Clock (Left) -->
+              <g transform="translate(64, 174)">
+                <circle cx="24" cy="24" r="22" fill="#FAF8F2" stroke="#1E2B34" stroke-width="2.2" />
+                <circle cx="24" cy="24" r="18" fill="none" stroke="#CFD5DC" stroke-width="1.2" />
+                <line x1="24" y1="24" x2="24" y2="12" stroke="#1E2B34" stroke-width="2.2" stroke-linecap="round" />
+                <line x1="24" y1="24" x2="34" y2="27" stroke="#1E2B34" stroke-width="2" stroke-linecap="round" />
+                <circle cx="24" cy="24" r="2.2" fill="#CC141B" />
+              </g>
+
+              <!-- Decorative Gears (Right) -->
+              <g transform="translate(508, 166)" fill="#9AA8B5" stroke="#1E2B34" stroke-width="2">
+                <circle cx="22" cy="22" r="13" />
+                <circle cx="22" cy="22" r="5" fill="#F7F5EE" />
+                <path d="M19 4h6v5h-6zM19 35h6v5h-6zM4 19h5v6H4zM35 19h5v6h-5z" />
+              </g>
+              <g transform="translate(534, 198)" fill="#C0C9D1" stroke="#1E2B34" stroke-width="1.8">
+                <circle cx="14" cy="14" r="9" />
+                <circle cx="14" cy="14" r="3.5" fill="#F7F5EE" />
+              </g>
+
+              <!-- Small Green Rising Arrow (Far Right) -->
+              <g transform="translate(492, 260)" stroke="#2D8A56" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="0,24 14,12 24,18 40,2" />
+                <polyline points="30,2 40,2 40,12" />
+              </g>
+
+              <!-- Central Globe Inside Magnifying Glass -->
+              <g transform="translate(292, 188)">
+                <!-- Handle Shadow & Grip -->
+                <g transform="rotate(42)">
+                  <rect x="82" y="-11" width="32" height="22" rx="4" fill="#9AA7B2" stroke="#1E2B34" stroke-width="2.6" />
+                  <rect x="112" y="-14" width="96" height="28" rx="11" fill="#A64B33" stroke="#1E2B34" stroke-width="2.8" />
+                  <line x1="126" y1="-6" x2="194" y2="-6" stroke="#C9735B" stroke-width="3" stroke-linecap="round" opacity="0.65" />
+                </g>
+
+                <!-- Outer Metallic Rim -->
+                <circle cx="0" cy="0" r="88" fill="#506270" stroke="#1E2B34" stroke-width="3" />
+                <circle cx="0" cy="0" r="80" fill="#DDE6ED" stroke="#1E2B34" stroke-width="2.4" />
+
+                <!-- Clipped Globe Interior -->
+                <defs>
+                  <clipPath id="globeClip">
+                    <circle cx="0" cy="0" r="76" />
+                  </clipPath>
+                </defs>
+                <g clip-path="url(#globeClip)">
+                  <circle cx="0" cy="0" r="76" fill="#EBF2F6" />
+                  <!-- Latitude / Longitude Grid -->
+                  <g stroke="#9EB2C2" stroke-width="1.2" fill="none">
+                    <ellipse cx="0" cy="0" rx="34" ry="76" />
+                    <ellipse cx="0" cy="0" rx="60" ry="76" />
+                    <line x1="0" y1="-76" x2="0" y2="76" />
+                    <line x1="-76" y1="0" x2="76" y2="0" />
+                    <path d="M-72 -28 Q0 -18 72 -28" />
+                    <path d="M-72 28 Q0 18 72 28" />
+                    <path d="M-54 -54 Q0 -42 54 -54" />
+                    <path d="M-54 54 Q0 42 54 54" />
+                  </g>
+                  <!-- Stylized Continents -->
+                  <path d="M-58 -24 C-46 -38, -28 -44, -22 -28 C-16 -12, -26 -2, -38 4 C-32 14, -22 24, -28 44 C-34 56, -48 48, -46 32 C-44 20, -52 10, -60 2 Z" fill="#2A4454" opacity="0.9" />
+                  <path d="M-6 -46 C10 -52, 34 -48, 48 -36 C60 -24, 62 -10, 48 -2 C36 4, 24 0, 18 -10 C12 -2, 22 14, 18 32 C14 48, 0 54, -8 40 C-14 28, -10 14, -14 4 C-20 -6, -12 -20, -2 -26 Z" fill="#2A4454" opacity="0.9" />
+                  <path d="M40 24 C50 20, 62 24, 62 36 C60 44, 48 48, 40 40 Z" fill="#2A4454" opacity="0.9" />
+                  <!-- Lens Highlight Reflection -->
+                  <path d="M-56 -38 A64 64 0 0 1 18 -60" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.55" />
+                </g>
+
+                <circle cx="0" cy="0" r="76" fill="none" stroke="#1E2B34" stroke-width="2.2" />
+              </g>
+
+              <!-- Tiny Red Growth Arrow (Top Right) -->
+              <g transform="translate(502, 74)" stroke="#CC141B" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="0,28 16,14 28,22 44,4" />
+                <polyline points="34,4 44,4 44,14" />
+              </g>
+            </svg>
+          </div>
+
+          <!-- Cover Bottom Footer (Kerman Chamber Logo replaces the 3 bottom lines) -->
+          <div class="cover-footer">
+            <div class="cover-logo-slot" id="chamberLogoSlot">
+              <!-- Built-in SVG Kerman Chamber of Commerce Emblem (replaceable with original PNG) -->
+              <svg viewBox="0 0 120 120" width="96" height="96" xmlns="http://www.w3.org/2000/svg" aria-label="نشان اتاق بازرگانی کرمان">
+                <circle cx="60" cy="60" r="56" fill="none" stroke="#33486E" stroke-width="2.6" stroke-dasharray="6 2.5" />
+                <circle cx="60" cy="60" r="46" fill="none" stroke="#33486E" stroke-width="1.5" />
+                <g fill="#33486E" transform="translate(60,60)">
+                  <path d="M0,-40 L10,-16 L0,-10 L-4,-28 Z" transform="rotate(0)" />
+                  <path d="M0,-40 L10,-16 L0,-10 L-4,-28 Z" transform="rotate(30)" />
+                  <path d="M0,-40 L10,-16 L0,-10 L-4,-28 Z" transform="rotate(60)" />
+                  <path d="M0,-40 L10,-16 L0,-10 L-4,-28 Z" transform="rotate(90)" />
+                  <path d="M0,-40 L10,-16 L0,-10 L-4,-28 Z" transform="rotate(120)" />
+                  <path d="M0,-40 L10,-16 L0,-10 L-4,-28 Z" transform="rotate(150)" />
+                  <path d="M0,-40 L10,-16 L0,-10 L-4,-28 Z" transform="rotate(180)" />
+                  <path d="M0,-40 L10,-16 L0,-10 L-4,-28 Z" transform="rotate(210)" />
+                  <path d="M0,-40 L10,-16 L0,-10 L-4,-28 Z" transform="rotate(240)" />
+                  <path d="M0,-40 L10,-16 L0,-10 L-4,-28 Z" transform="rotate(270)" />
+                  <path d="M0,-40 L10,-16 L0,-10 L-4,-28 Z" transform="rotate(300)" />
+                  <path d="M0,-40 L10,-16 L0,-10 L-4,-28 Z" transform="rotate(330)" />
+                  <circle cx="0" cy="0" r="9.5" fill="#F7F5EE" />
+                  <circle cx="0" cy="0" r="4.6" fill="#33486E" />
+                </g>
+              </svg>
+              <div class="cover-logo-org">اتاق بازرگانی، صنایع، معادن و کشاورزی کرمان</div>
+              <div class="cover-logo-dept">مرکز مطالعات و پژوهش‌های اقتصادی</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== PAGE 2: LETTERHEAD + INTRO + SECTION 1 ==================== -->
+    <div class="page-scaler">
+      <section class="page inner-page">
+        <!-- Official Institutional Letterhead (Text only; emblem moved to cover) -->
+        <header class="letterhead">
+          <div class="chamber-identity">
+            <div class="chamber-text">
+              <div class="chamber-org">اتاق بازرگانی، صنایع، معادن و کشاورزی کرمان</div>
+              <div class="chamber-dept">مرکز مطالعات و پژوهش‌های اقتصادی</div>
+            </div>
+          </div>
+
+          <div class="report-badge-box">
+            <div class="report-badge-kicker">گزارش ارزیابی | ویژه سال ۲۰۲۶</div>
+            <div class="report-badge-title">کارنامه پیش‌بینی‌های اکونومیست در سال ۲۰۲۶</div>
+          </div>
+        </header>
+
+        <main class="page-content">
+          <!-- Verbatim Opening Paragraph in Executive Lead Box -->
+          <div class="intro-callout">
+            <p class="body-text">نشریه اکونومیست در شماره ویژه "جهان پیش‌رو 2027"، بخشی را به ارزیابی پیش‌بینی‌های خود درباره سال ۲۰۲۶ اختصاص داده است. این ارزیابی از آن جهت اهمیت دارد که علاوه بر بررسی میزان تحقق پیش‌بینی‌ها، تصویری از محدودیت‌های تحلیل روندهای جهانی و دشواری پیش‌بینی رفتار بازیگران سیاسی و اقتصادی ارائه می‌دهد. مرور این کارنامه نشان می‌دهد اکونومیست در تشخیص برخی روندهای ژئوپلیتیکی و اقتصادی موفق عمل کرده، اما در برابر مهم‌ترین تحول نظامی سال، یعنی ورود مستقیم آمریکا به جنگ با ایران، دچار خطای جدی شده است.</p>
+          </div>
+
+          <!-- Section 1 -->
+          <div class="section-heading">
+            <span class="section-num">۱</span>
+            <h2>پیش‌بینی‌هایی که به واقعیت پیوستند</h2>
+          </div>
+
+          <p class="body-text">یکی از پیش‌بینی‌های قابل توجه اکونومیست درباره احتمال اقدام نظامی آمریکا علیه ونزوئلا و دستگیری نیکلاس مادورو بود. این نشریه در شماره سال ۲۰۲۶ خود نوشته بود که اگر فرصتی برای دستگیری یا حذف مادورو فراهم شود، دونالد ترامپ حتی ممکن است از نیروهای ویژه استفاده کند. این سناریو در سوم ژانویه ۲۰۲۶ تحقق یافت؛ زمانی که نیروهای آمریکایی در عملیاتی در کاراکاس، مادورو را بازداشت کردند. این اتفاق را می‌توان یکی از موفق‌ترین پیش‌بینی‌های اکونومیست در سال گذشته دانست؛ زیرا نشریه صرفاً به احتمال افزایش فشار سیاسی و اقتصادی بر ونزوئلا اشاره نکرده بود، بلکه سناریوی مشخصی از مداخله مستقیم نظامی را نیز مطرح کرده بود.</p>
+
+          <p class="body-text">در خاورمیانه نیز برخی ارزیابی‌ها درست از آب درآمدند. اکونومیست از آیت الله سید مجتبی خامنه‌ای به‌عنوان یکی از افرادی نام برده بود که در صورت خالی‌شدن جایگاه رهبری ایران باید تحولات مربوط به او را دنبال کرد. با شهادت رهبر پیشین ایران در جریان جنایت آمریکا، موضوع جانشینی به یکی از مسائل محوری تحولات داخلی ایران تبدیل شد. همچنین این نشریه درباره شکنندگی وضعیت امنیت کشتیرانی در منطقه هشدار داده و احتمال بسته‌شدن تنگه هرمز یا ازسرگیری حملات حوثی‌ها در دریای سرخ را مطرح کرده بود. وقوع جنگ ایران و اختلال در مسیر انتقال انرژی، اهمیت این هشدار را بیش از پیش آشکار کرد.</p>
+
+          <p class="body-text">پیش‌بینی تداوم آتش‌بس شکننده در غزه نیز از جمله مواردی بود که اکونومیست در مرور سالانه خود به آن اشاره می‌کند. در خارج از خاورمیانه، ادامه جنگ اوکراین، افزایش اقدامات موسوم به منطقه خاکستری روسیه در اروپا و مبهم‌ترشدن مرز میان جنگ و صلح از دیگر روندهایی بودند که این نشریه پیش‌تر نسبت به آن‌ها هشدار داده بود. در حوزه سیاست اروپا نیز احتمال شکست ویکتور اوربان در انتخابات مجارستان در زمره پیش‌بینی‌هایی قرار گرفته است که اکونومیست در مرور خود مطرح می‌کند.</p>
+
+          <p class="body-text">در حوزه اقتصاد آمریکا، یکی از ارزیابی‌های درست به محدودشدن اختیارات ترامپ در تعیین تعرفه‌های تجاری مربوط می‌شد. اکونومیست پیش‌بینی کرده بود دیوان عالی آمریکا احتمالاً بخشی از اختیارات رئیس‌جمهور در اعمال تعرفه‌ها را محدود خواهد کرد.</p>
+        </main>
+
+        <footer class="page-footer">
+          <span class="page-footer-org">اتاق بازرگانی، صنایع، معادن و کشاورزی کرمان • مرکز مطالعات و پژوهش‌های اقتصادی</span>
+          <span class="page-number-pill">صفحه <span class="page-number-box">۲</span> از ۴</span>
+        </footer>
+      </section>
+    <!-- ==================== PAGE 3: SECTION 2 + FULL SECTION 3 ==================== -->
+    <div class="page-scaler">
+      <section class="page inner-page page-compact">
+        <header class="running-header">
+          <div class="running-header-right">
+            <span class="running-header-dot"></span>
+            <span>اتاق بازرگانی، صنایع، معادن و کشاورزی کرمان | مرکز مطالعات و پژوهش‌های اقتصادی</span>
+          </div>
+          <div class="running-header-left">کارنامه پیش‌بینی‌های اکونومیست در سال ۲۰۲۶</div>
+        </header>
+
+        <main class="page-content">
+          <!-- Section 2 -->
+          <div class="section-heading">
+            <span class="section-num">۲</span>
+            <h2>هوش مصنوعی، تحقق هم‌زمان سه سناریوی رونق، رکود و واکنش منفی</h2>
+          </div>
+
+          <p class="body-text">یکی از جالب‌ترین بخش‌های ارزیابی اکونومیست به پیش‌بینی‌های مربوط به هوش مصنوعی اختصاص دارد. این نشریه در شماره سال ۲۰۲۶ پرسیده بود که آیا پیشرفت هوش مصنوعی به رونق اقتصادی منجر خواهد شد، حبابی شکل خواهد گرفت که در نهایت به سقوط بینجامد، یا موجی از واکنش منفی اجتماعی و سیاسی علیه این فناوری ایجاد خواهد شد؟</p>
+
+          <p class="body-text">ارزیابی اکونومیست این است که در عمل، هر سه اتفاق تا حدودی رخ داده‌اند. هوش مصنوعی برای گروهی از شرکت‌ها و فعالان اقتصادی فرصت‌های جدیدی ایجاد کرد و به افزایش سرمایه‌گذاری و ارزش‌گذاری برخی کسب‌وکارها انجامید؛ اما برای گروهی دیگر، به معنای عقب‌ماندگی رقابتی، نگرانی از آینده مشاغل و احساس زیان اقتصادی بود. هم‌زمان، نگرانی درباره پیامدهای اجتماعی، امنیتی و اقتصادی این فناوری به شکل‌گیری واکنش‌های انتقادی و مخالفت با گسترش آن منجر شد.</p>
+
+          <p class="body-text">اهمیت این مورد در آن است که اکونومیست به جای پیش‌بینی یک نتیجه مشخص، چند سناریوی متفاوت را مطرح کرده بود و تحولات سال ۲۰۲۶ نشان داد که این سناریوها لزوماً متناقض نیستند و می‌توانند به‌طور هم‌زمان اتفاق بیفتند. به بیان دیگر، یک فناوری ممکن است در سطح کلان سرمایه‌گذاری و ارزش بازار رونق ایجاد کند، اما در سطح بنگاه‌ها و نیروی کار، برندگان و بازندگانی داشته باشد.</p>
+
+          <!-- Section 3 (Complete on Page 3) -->
+          <div class="section-heading spaced-top">
+            <span class="section-num">۳</span>
+            <h2>بزرگ‌ترین خطای پیش‌بینی، ورود آمریکا به جنگ با ایران</h2>
+          </div>
+
+          <p class="body-text">با وجود موفقیت در برخی پیش‌بینی‌ها، اکونومیست مهم‌ترین خطای تحلیلی خود در سال ۲۰۲۶ را عدم پیش‌بینی وقوع جنگ ایران می‌داند. این نشریه در تحلیل قبلی خود احتمال داده بود اسرائیل بار دیگر برای حمله به ایران تلاش کند، اما ترامپ در برابر این درخواست مقاومت خواهد کرد. مبنای اصلی این ارزیابی، هزینه‌های سنگین چنین جنگی برای آمریکا و اقتصاد جهانی، به‌ویژه خطر بسته‌شدن تنگه هرمز و اختلال در بازار انرژی بود.</p>
+
+          <p class="body-text">علاوه بر این، اکونومیست معتقد بود ترامپ با وعده پرهیز از ورود به جنگ‌های جدید در خاورمیانه به قدرت رسیده و بنابراین تمایلی به آغاز یک درگیری گسترده دیگر نخواهد داشت. اما تحولات برخلاف این سناریو پیش رفت. ترامپ در ۲۸ فوریه ۲۰۲۶ در کنار اسرائیل وارد جنگ با ایران شد؛ تحولی که خود اکونومیست آن را بزرگ‌ترین خطای پیش‌بینی سال خود معرفی می‌کند.</p>
+
+          <p class="body-text">نکته قابل توجه در تحلیل بعدی اکونومیست، توضیحی است که درباره منشأ این خطا ارائه می‌دهد. به اعتقاد این نشریه، تحلیلگران بیش از اندازه رفتار رهبران سیاسی را بر مبنای محاسبات عقلانی و هزینه‌فایده ارزیابی می‌کنند. در حالی که تصمیم‌گیرندگان ممکن است تحت تأثیر ملاحظات ایدئولوژیک، هیجانات سیاسی، برداشت‌های شخصی از قدرت یا تلاش برای تثبیت میراث تاریخی خود تصمیم‌هایی بگیرند که از منظر محاسبات متعارف اقتصادی و امنیتی چندان منطقی به نظر نمی‌رسند.</p>
+
+          <p class="body-text">اکونومیست همچنین به نقش عملیات ونزوئلا در این تحول اشاره می‌کند. به اعتقاد سردبیر این نشریه، موفقیت ترامپ در عملیات دستگیری مادورو به افزایش اعتمادبه‌نفس او کمک کرد و در تصمیم بعدی برای حمله به ایران بی‌تأثیر نبود. این تجربه نشان می‌دهد که حتی تحقق یک پیش‌بینی موفق نیز می‌تواند زمینه‌ساز شرایطی شود که پیش‌بینی بعدی را دشوارتر کند.</p>
+        </main>
+
+        <footer class="page-footer">
+          <span class="page-footer-org">اتاق بازرگانی، صنایع، معادن و کشاورزی کرمان • مرکز مطالعات و پژوهش‌های اقتصادی</span>
+          <span class="page-number-pill">صفحه <span class="page-number-box">۳</span> از ۴</span>
+        </footer>
+      </section>
+    </div>
+
+    <!-- ==================== PAGE 4: SECTION 4 (BALANCED EXECUTIVE LAYOUT) ==================== -->
+    <div class="page-scaler">
+      <section class="page inner-page page-lessons">
+        <header class="running-header">
+          <div class="running-header-right">
+            <span class="running-header-dot"></span>
+            <span>اتاق بازرگانی، صنایع، معادن و کشاورزی کرمان | مرکز مطالعات و پژوهش‌های اقتصادی</span>
+          </div>
+          <div class="running-header-left">کارنامه پیش‌بینی‌های اکونومیست در سال ۲۰۲۶</div>
+        </header>
+
+        <main class="page-content">
+          <!-- Section 4 -->
+          <div class="section-heading">
+            <span class="section-num">۴</span>
+            <h2>درس‌هایی از کارنامه پیش‌بینی‌ها</h2>
+          </div>
+
+          <div class="lessons-lead">
+            <p class="body-text">مرور پیش‌بینی‌های اکونومیست در سال ۲۰۲۶ چند نکته مهم برای تحلیلگران اقتصادی و سیاسی دارد.</p>
+          </div>
+
+          <div class="lessons-stack">
+            <div class="lesson-card">
+              <span class="lesson-index">۰۱</span>
+              <p class="body-text">نخست آنکه تشخیص روندهای بلندمدت و شناسایی نقاط آسیب‌پذیر نظام بین‌الملل، اگرچه اهمیت زیادی دارد، لزوماً به معنای توانایی پیش‌بینی دقیق زمان و چگونگی وقوع رویدادها نیست. اکونومیست توانسته بود درباره شکنندگی امنیت کشتیرانی، تداوم جنگ اوکراین و افزایش تنش‌های ژئوپلیتیکی هشدار دهد، اما نتوانست تصمیم نهایی آمریکا برای ورود به جنگ با ایران را به‌درستی پیش‌بینی کند.</p>
+            </div>
+
+            <div class="lesson-card">
+              <span class="lesson-index">۰۲</span>
+              <p class="body-text">دوم آنکه تحولات جهانی را نمی‌توان در چارچوب‌های مجزای سیاسی، اقتصادی و امنیتی تحلیل کرد. عملیات ونزوئلا، جنگ ایران، وضعیت بازار انرژی و پیامدهای اقتصادی آن‌ها زنجیره‌ای از رویدادهای به‌هم‌پیوسته را شکل دادند. آنچه در ابتدا یک تحول سیاسی یا نظامی به نظر می‌رسد، می‌تواند به‌سرعت به مسئله‌ای اقتصادی در مقیاس جهانی تبدیل شود.</p>
+            </div>
+
+            <div class="lesson-card">
+              <span class="lesson-index">۰۳</span>
+              <p class="body-text">سوم آنکه در شرایط نااطمینانی، اتکا به یک سناریوی اصلی می‌تواند هزینه‌ساز باشد. تجربه سال ۲۰۲۶ نشان می‌دهد تحلیلگران باید علاوه بر محتمل‌ترین مسیر، سناریوهای کم‌احتمال اما پرهزینه را نیز در ارزیابی‌های خود لحاظ کنند؛ به‌ویژه زمانی که تصمیم‌گیری در اختیار بازیگرانی است که الزاماً مطابق محاسبات متعارف اقتصادی رفتار نمی‌کنند.</p>
+            </div>
+          </div>
+        </main>
+
+        <footer class="page-footer">
+          <span class="page-footer-org">اتاق بازرگانی، صنایع، معادن و کشاورزی کرمان • مرکز مطالعات و پژوهش‌های اقتصادی</span>
+          <span class="page-number-pill">صفحه <span class="page-number-box">۴</span> از ۴</span>
+        </footer>
+      </section>
+    </div>
+
+  </div>
+
+  <script>
+    // ================= GLOBAL STATE =================
+    let customCoverDataUrl = null;
+    let customLogoDataUrl = null;
+    let isClassicFont = false;
+    let toastTimer = null;
+
+    /**
+     * Show non-blocking notification toast (instead of alert).
+     */
+    function showToast(message, isSuccess = false, duration = 4500) {
+      const toast = document.getElementById('toastBanner');
+      if (!toast) return;
+      toast.textContent = message;
+      toast.classList.toggle('success', isSuccess);
+      toast.classList.add('visible');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('visible');
+      }, duration);
+    }
+
+    /**
+     * Automatically scale A4 pages so they fit comfortably inside
+     * narrow split-pane previews or mobile viewports without clipping buttons.
+     */
+    function scalePagesToViewport() {
+      const workspace = document.getElementById('workspace');
+      const scalers = document.querySelectorAll('.page-scaler');
+      if (!workspace || !scalers.length) return;
+
+      // 210mm x 297mm converted to CSS px at 96dpi
+      const pageWidthPx = 793.7;
+      const pageHeightPx = 1122.5;
+      const availableWidth = Math.max(260, workspace.clientWidth - 24);
+      const scale = Math.min(1, availableWidth / pageWidthPx);
+
+      scalers.forEach((scaler) => {
+        const page = scaler.querySelector('.page');
+        if (!page) return;
+        scaler.style.width = `${Math.round(pageWidthPx * scale)}px`;
+        scaler.style.height = `${Math.round(pageHeightPx * scale)}px`;
+        page.style.transform = scale < 1 ? `scale(${scale})` : 'none';
+      });
+    }
+
+    /**
+     * Trigger hidden file input safely.
+     */
+    function triggerUpload(inputId) {
+      const input = document.getElementById(inputId);
+      if (input) {
+        input.value = '';
+        input.click();
+      }
+    }
+
+    /**
+     * Print / Export document to PDF using browser Save as PDF.
+     */
+    function exportPDF() {
+      try {
+        window.print();
+        showToast('پنجره چاپ باز شد؛ Destination را روی Save as PDF و تیک Background graphics را فعال کنید.', true, 6000);
+      } catch (err) {
+        showToast('اگر پنجره چاپ در این پیش‌نمایش باز نشد، فایل را با پسوند .html ذخیره و در Chrome یا Edge باز کنید.', false, 6500);
+      }
+    }
+
+    /**
+     * Toggle between Vazirmatn (modern official) and Noto Naskh Arabic (classic administrative).
+     */
+    function toggleFont() {
+      isClassicFont = !isClassicFont;
+      document.body.classList.toggle('font-classic', isClassicFont);
+      const btn = document.getElementById('fontToggleBtn');
+      if (btn) {
+        btn.textContent = isClassicFont
+          ? 'فونت: نسخ کلاسیک اداری'
+          : 'فونت: وزیرمتن (رسمی مدرن)';
+      }
+      showToast(isClassicFont ? 'فونت به نسخ کلاسیک اداری تغییر یافت.' : 'فونت به وزیرمتن رسمی مدرن تغییر یافت.', true, 2500);
+    }
+
+    /**
+     * Load custom cover image chosen by user.
+     */
+    function handleCoverUpload(event) {
+      try {
+        const file = event.target.files && event.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function (e) {
+          customCoverDataUrl = e.target.result;
+          const preview = document.getElementById('customCoverPreview');
+          preview.src = customCoverDataUrl;
+          document.getElementById('coverPage').classList.add('has-custom-cover');
+          showToast('تصویر جلد اصلی با موفقیت در صفحه اول (و خروجی Word) جایگزین شد.', true);
+        };
+        reader.onerror = function () {
+          showToast('خواندن تصویر جلد ناموفق بود. لطفاً تصویر دیگری انتخاب کنید.');
+        };
+        reader.readAsDataURL(file);
+      } catch (err) {
+        showToast('خطا در بارگذاری تصویر جلد.');
+      }
+    }
+
+    /**
+     * Load custom Kerman Chamber logo into Page 1 bottom area.
+     */
+    function handleLogoUpload(event) {
+      try {
+        const file = event.target.files && event.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function (e) {
+          customLogoDataUrl = e.target.result;
+          const slot = document.getElementById('chamberLogoSlot');
+          slot.innerHTML = '';
+          const img = document.createElement('img');
+          img.src = customLogoDataUrl;
+          img.alt = 'لوگوی اتاق بازرگانی کرمان';
+          slot.appendChild(img);
+          showToast('لوگوی اتاق با موفقیت در پایین صفحه اول (و خروجی Word) قرار گرفت.', true);
+        };
+        reader.onerror = function () {
+          showToast('خواندن تصویر لوگو ناموفق بود. لطفاً تصویر دیگری انتخاب کنید.');
+        };
+        reader.readAsDataURL(file);
+      } catch (err) {
+        showToast('خطا در بارگذاری لوگوی اتاق.');
+      }
+    }
+
+    /**
+     * Escape text safely for inclusion in generated Word HTML.
+     */
+    function escapeHtml(text) {
+      return String(text || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    /**
+     * Rasterize an inline SVG element into a high-resolution PNG Data URL
+     * so Microsoft Word can display vector artwork faithfully.
+     */
+    function svgToPngDataUrl(svgElement, width, height) {
+      return new Promise((resolve) => {
+        try {
+          if (!svgElement) {
+            resolve(null);
+            return;
+          }
+          const clone = svgElement.cloneNode(true);
+          clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+          clone.setAttribute('width', String(width));
+          clone.setAttribute('height', String(height));
+
+          const serializer = new XMLSerializer();
+          const svgString = serializer.serializeToString(clone);
+          const svgDataUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgString);
+
+          const img = new Image();
+          img.onload = function () {
+            try {
+              const canvas = document.createElement('canvas');
+              canvas.width = width;
+              canvas.height = height;
+              const ctx = canvas.getContext('2d');
+              ctx.clearRect(0, 0, width, height);
+              ctx.drawImage(img, 0, 0, width, height);
+              resolve(canvas.toDataURL('image/png'));
+            } catch (canvasErr) {
+              resolve(null);
+            }
+          };
+          img.onerror = function () {
+            resolve(null);
+          };
+          img.src = svgDataUrl;
+        } catch (err) {
+          resolve(null);
+        }
+      });
+    }
+
+    /**
+     * Build Word-compatible top crimson/navy accent bar matching .inner-page::before.
+     */
+    function buildWordAccentBar() {
+      return `<table width="100%" dir="rtl" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-bottom:10pt;">
+        <tr style="height:4pt;">
+          <td width="72%" bgcolor="#CC141B" style="width:72%; height:4pt; background-color:#CC141B; font-size:1pt; line-height:4pt;">&nbsp;</td>
+          <td width="28%" bgcolor="#33486E" style="width:28%; height:4pt; background-color:#33486E; font-size:1pt; line-height:4pt;">&nbsp;</td>
+        </tr>
+      </table>`;
+    }
+
+    /**
+     * Build Word-compatible running header table for pages 3 and 4.
+     */
+    function buildWordRunningHeader(uiFont, marginBottom = '12pt') {
+      return `<table width="100%" dir="rtl" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; border-bottom:1pt solid #C9C4B5; margin-bottom:${marginBottom};">
+        <tr>
+          <td style="padding:0 0 5pt 8pt; vertical-align:middle; text-align:right; font-family:${uiFont}; font-size:8pt; font-weight:bold; color:#33486E;">
+            <span style="color:#CC141B; font-size:9pt;">&#9632;</span>&nbsp;
+            اتاق بازرگانی، صنایع، معادن و کشاورزی کرمان | مرکز مطالعات و پژوهش‌های اقتصادی
+          </td>
+          <td width="205" style="width:154pt; padding:0 8pt 5pt 0; vertical-align:middle; text-align:left; font-family:${uiFont}; font-size:8pt; font-weight:bold; color:#16252E;">
+            کارنامه پیش‌بینی‌های اکونومیست در سال ۲۰۲۶
+          </td>
+        </tr>
+      </table>`;
+    }
+
+    /**
+     * Build Word-compatible section heading table with crimson number badge.
+     */
+    function buildWordSectionHeading(numText, titleText, uiFont, addTopSpace, marginTopOverride, marginBottomOverride) {
+      const mTop = marginTopOverride || (addTopSpace ? '12pt' : '4pt');
+      const mBottom = marginBottomOverride || '8pt';
+      return `<table width="100%" dir="rtl" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-top:${mTop}; margin-bottom:${mBottom}; border-bottom:1.2pt solid #EAE7DE;">
+        <tr>
+          <td width="24" bgcolor="#CC141B" style="width:18pt; height:18pt; background-color:#CC141B; color:#FFFFFF; font-family:${uiFont}; font-size:9pt; font-weight:bold; text-align:center; vertical-align:middle; padding:2pt 4pt;">
+            ${escapeHtml(numText)}
+          </td>
+          <td style="padding:1pt 8pt 4pt 0; vertical-align:middle; text-align:right; font-family:${uiFont}; font-size:11.5pt; font-weight:bold; color:#16252E;">
+            ${escapeHtml(titleText)}
+          </td>
+        </tr>
+      </table>`;
+    }
+
+    /**
+     * Build Word-compatible page footer table with boxed page number.
+     */
+    function buildWordFooter(pageNumText, uiFont) {
+      return `<table width="100%" dir="rtl" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; border-top:1pt solid #C9C4B5; margin-top:12pt;">
+        <tr>
+          <td style="padding-top:5pt; vertical-align:middle; text-align:right; font-family:${uiFont}; font-size:7.8pt; color:#566370;">
+            اتاق بازرگانی، صنایع، معادن و کشاورزی کرمان • مرکز مطالعات و پژوهش‌های اقتصادی
+          </td>
+          <td width="95" style="width:72pt; padding-top:5pt; vertical-align:middle; text-align:left; font-family:${uiFont}; font-size:8pt; font-weight:bold; color:#16252E;">
+            صفحه
+            <span style="background-color:#33486E; color:#FFFFFF; font-size:8pt; font-weight:bold;">&nbsp;${escapeHtml(pageNumText)}&nbsp;</span>
+            از ۴
+          </td>
+        </tr>
+      </table>`;
+    }
+
+    /**
+     * Convert inner page main content DOM nodes into matching Word-compatible HTML
+     * so text remains 100% verbatim and synchronized with the on-screen preview.
+     */
+    function buildWordInnerContent(pageEl, bodyFont, uiFont) {
+      const mainEl = pageEl.querySelector('main.page-content');
+      if (!mainEl) return '';
+
+      const isCompact = pageEl.classList.contains('page-compact');
+      const isLessons = pageEl.classList.contains('page-lessons');
+
+      const pStyle = isCompact
+        ? `font-family:${bodyFont}; mso-bidi-font-family:${bodyFont}; font-size:9.3pt; line-height:146%; text-align:justify; color:#222B33; margin-top:0; margin-bottom:4.8pt; direction:rtl;`
+        : `font-family:${bodyFont}; mso-bidi-font-family:${bodyFont}; font-size:9.8pt; line-height:158%; text-align:justify; color:#222B33; margin-top:0; margin-bottom:7pt; direction:rtl;`;
+      let html = '';
+
+      Array.from(mainEl.children).forEach((child, idx) => {
+        if (child.classList.contains('intro-callout')) {
+          const text = child.textContent.trim();
+          html += `<table width="100%" dir="rtl" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-bottom:11pt;">
+            <tr>
+              <td bgcolor="#FAF9F4" style="background-color:#FAF9F4; border-top:1pt solid #DFDCD2; border-bottom:1pt solid #DFDCD2; border-left:1pt solid #DFDCD2; border-right:3.5pt solid #CC141B; padding:9pt 12pt; text-align:justify; direction:rtl;">
+                <p style="font-family:${bodyFont}; mso-bidi-font-family:${bodyFont}; font-size:9.8pt; line-height:158%; font-weight:bold; color:#16252E; margin:0; text-align:justify;">${escapeHtml(text)}</p>
+              </td>
+            </tr>
+          </table>`;
+        } else if (child.classList.contains('lessons-lead')) {
+          const text = child.textContent.trim();
+          html += `<table width="100%" dir="rtl" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-bottom:15pt;">
+            <tr>
+              <td bgcolor="#FAF9F4" style="background-color:#FAF9F4; border-top:1pt solid #DFDCD2; border-bottom:1pt solid #DFDCD2; border-left:1pt solid #DFDCD2; border-right:3.5pt solid #33486E; padding:10pt 13pt; text-align:justify; direction:rtl;">
+                <p style="font-family:${bodyFont}; mso-bidi-font-family:${bodyFont}; font-size:10pt; line-height:165%; font-weight:bold; color:#16252E; margin:0; text-align:justify;">${escapeHtml(text)}</p>
+              </td>
+            </tr>
+          </table>`;
+        } else if (child.classList.contains('section-heading')) {
+          const numEl = child.querySelector('.section-num');
+          const h2El = child.querySelector('h2');
+          const addSpace = child.classList.contains('spaced-top') || idx > 0;
+          const topMargin = isCompact ? (addSpace ? '8pt' : '2pt') : (isLessons ? '8pt' : undefined);
+          const bottomMargin = isCompact ? '5.5pt' : (isLessons ? '12pt' : undefined);
+          html += buildWordSectionHeading(
+            numEl ? numEl.textContent.trim() : '',
+            h2El ? h2El.textContent.trim() : '',
+            uiFont,
+            addSpace,
+            topMargin,
+            bottomMargin
+          );
+        } else if (child.classList.contains('body-text')) {
+          html += `<p style="${pStyle}">${escapeHtml(child.textContent.trim())}</p>`;
+        } else if (child.classList.contains('lessons-stack')) {
+          const cards = child.querySelectorAll('.lesson-card');
+          cards.forEach((card) => {
+            const indexEl = card.querySelector('.lesson-index');
+            const cardTextEl = card.querySelector('.body-text');
+            const cardGap = isLessons ? '13pt' : '7pt';
+            const cardPadV = isLessons ? '13pt' : '8pt';
+            const cardFont = isLessons ? '10pt' : '9.6pt';
+            const cardLine = isLessons ? '174%' : '156%';
+            html += `<table width="100%" dir="rtl" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-bottom:${cardGap};">
+              <tr>
+                <td width="40" bgcolor="#FCFBF8" style="width:30pt; background-color:#FCFBF8; border-top:1pt solid #E6E2D6; border-bottom:1pt solid #E6E2D6; border-right:4pt solid #33486E; padding:${cardPadV} 7pt ${cardPadV} 4pt; vertical-align:top; text-align:center;">
+                  <div style="background-color:#F4EFE6; border:1pt solid #E3DCCE; color:#CC141B; font-family:${uiFont}; font-size:9.8pt; font-weight:bold; padding:3pt 4pt; text-align:center;">
+                    ${escapeHtml(indexEl ? indexEl.textContent.trim() : '')}
+                  </div>
+                </td>
+                <td bgcolor="#FCFBF8" style="background-color:#FCFBF8; border-top:1pt solid #E6E2D6; border-bottom:1pt solid #E6E2D6; border-left:1pt solid #E6E2D6; padding:${cardPadV} 4pt ${cardPadV} 12pt; vertical-align:top; text-align:justify; direction:rtl;">
+                  <p style="font-family:${bodyFont}; mso-bidi-font-family:${bodyFont}; font-size:${cardFont}; line-height:${cardLine}; color:#222B33; margin:0; text-align:justify;">${escapeHtml(cardTextEl ? cardTextEl.textContent.trim() : '')}</p>
+                </td>
+              </tr>
+            </table>`;
+          });
+        }
+      });
+
+      return html;
+    }
+
+    /**
+     * Build and download formatted Microsoft Word (.doc) file closely matching
+     * the 4-page on-screen layout (cover artwork, logo, headers, footers, badges, cards).
+     */
+    async function exportWord() {
+      const wordBtn = document.querySelector('.btn-word');
+      const originalBtnHtml = wordBtn ? wordBtn.innerHTML : '';
+
+      try {
+        if (wordBtn) {
+          wordBtn.disabled = true;
+          wordBtn.style.opacity = '0.75';
+        }
+        showToast('در حال آماده‌سازی تصاویر و صفحه‌آرایی دقیق نسخه Word...', true, 4000);
+
+        const bodyFont = isClassicFont
+          ? "'Noto Naskh Arabic', 'B Nazanin', Tahoma, serif"
+          : "'Vazirmatn', 'B Nazanin', Tahoma, sans-serif";
+        const uiFont = "'Vazirmatn', 'B Nazanin', Tahoma, sans-serif";
+
+        // Rasterize inline SVGs to crisp PNGs so Word displays them properly
+        const coverSvgEl = document.querySelector('.cover-graphic-wrap svg');
+        const logoSvgEl = document.querySelector('#chamberLogoSlot svg');
+        const [coverGraphicPng, defaultLogoPng] = await Promise.all([
+          svgToPngDataUrl(coverSvgEl, 1120, 718),
+          customLogoDataUrl ? Promise.resolve(null) : svgToPngDataUrl(logoSvgEl, 240, 240)
+        ]);
+
+        // Cover Chamber Logo Block (uploaded image or rasterized SVG emblem)
+        let coverLogoHtml = '';
+        if (customLogoDataUrl) {
+          coverLogoHtml = `<img src="${customLogoDataUrl}" width="240" style="max-width:74mm; max-height:40mm; height:auto;" alt="لوگوی اتاق بازرگانی کرمان" />`;
+        } else {
+          const emblemImg = defaultLogoPng
+            ? `<img src="${defaultLogoPng}" width="84" height="84" style="width:22mm; height:22mm;" alt="نشان اتاق بازرگانی کرمان" /><br/>`
+            : '';
+          coverLogoHtml = `${emblemImg}
+            <div style="font-family:${uiFont}; font-size:11.5pt; font-weight:bold; color:#33486E; margin-top:4pt;">اتاق بازرگانی، صنایع، معادن و کشاورزی کرمان</div>
+            <div style="font-family:${uiFont}; font-size:9.5pt; font-weight:bold; color:#33486E; margin-top:2pt;">مرکز مطالعات و پژوهش‌های اقتصادی</div>`;
+        }
+
+        // Cover Central Illustration PNG Block
+        const graphicRowHtml = coverGraphicPng
+          ? `<img src="${coverGraphicPng}" width="540" height="346" style="width:143mm; height:91.6mm;" alt="تصویر تحلیلی ارزیابی پیش‌بینی‌های جهانی" />`
+          : '';
+
+        // Full A4 Cover HTML (edge-to-edge cream background matching Page 1)
+        const coverHtml = customCoverDataUrl
+          ? `<table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin:0; padding:0;">
+               <tr>
+                 <td style="padding:0; margin:0; text-align:center;">
+                   <img src="${customCoverDataUrl}" width="790" height="1116" style="width:209mm; height:295mm;" alt="طرح جلد گزارش" />
+                 </td>
+               </tr>
+             </table>`
+          : `<table width="100%" dir="rtl" cellpadding="0" cellspacing="0" border="0" bgcolor="#F7F5EE" style="width:100%; border-collapse:collapse; background-color:#F7F5EE;">
+               <tr>
+                 <td bgcolor="#F7F5EE" style="background-color:#F7F5EE; height:20pt; font-size:1pt; line-height:20pt;">&nbsp;</td>
+               </tr>
+               <tr>
+                 <td bgcolor="#CC141B" style="background-color:#CC141B; padding:0;">
+                   <table width="100%" dir="rtl" cellpadding="0" cellspacing="0" border="0" bgcolor="#CC141B" style="width:100%; border-collapse:collapse; background-color:#CC141B;">
+                     <tr>
+                       <td bgcolor="#CC141B" style="background-color:#CC141B; padding:16pt 28pt 16pt 14pt; vertical-align:middle; text-align:right;">
+                         <div style="font-family:${uiFont}; font-size:13pt; font-weight:bold; color:#FFFFFF; margin-bottom:4pt;">گزارش ارزیابی | بررسی عملکرد پیش‌بینی‌های سال ۲۰۲۶</div>
+                         <div dir="ltr" style="font-family:Georgia, 'Times New Roman', serif; font-size:9.5pt; color:#FFFFFF; text-align:right;">2026 PREDICTIONS REPORT CARD</div>
+                       </td>
+                       <td width="142" bgcolor="#CC141B" style="width:106pt; background-color:#CC141B; border-right:2.5pt solid #F7F5EE; border-left:2.5pt solid #F7F5EE; padding:12pt 6pt; vertical-align:middle; text-align:center;">
+                         <div dir="ltr" style="font-family:Georgia, 'Times New Roman', serif; font-size:16pt; font-weight:bold; line-height:1.1; color:#FFFFFF;">The</div>
+                         <div dir="ltr" style="font-family:Georgia, 'Times New Roman', serif; font-size:18.5pt; font-weight:bold; line-height:1.1; color:#FFFFFF;">Economist</div>
+                       </td>
+                       <td width="22" bgcolor="#CC141B" style="width:16pt; background-color:#CC141B; font-size:1pt;">&nbsp;</td>
+                     </tr>
+                   </table>
+                 </td>
+               </tr>
+               <tr>
+                 <td bgcolor="#F7F5EE" style="background-color:#F7F5EE; padding:34pt 24pt 10pt 24pt; text-align:center;">
+                   <div style="font-family:${uiFont}; font-size:31pt; font-weight:bold; color:#16252E; line-height:132%;">
+                     کارنامه<br/>پیش‌بینی‌های اکونومیست<br/>در سال <span style="color:#CC141B;">۲۰۲۶</span>
+                   </div>
+                   <div style="font-family:${uiFont}; font-size:11.5pt; font-weight:bold; color:#23333D; margin-top:12pt;">
+                     ارزیابی میزان تحقق، صحت‌سنجی و تحلیل عملکرد پیش‌بینی‌های سال گذشته
+                   </div>
+                 </td>
+               </tr>
+               <tr>
+                 <td bgcolor="#F7F5EE" style="background-color:#F7F5EE; padding:12pt 16pt 10pt 16pt; text-align:center; vertical-align:middle;">
+                   ${graphicRowHtml}
+                 </td>
+               </tr>
+               <tr>
+                 <td bgcolor="#F7F5EE" style="background-color:#F7F5EE; padding:26pt 24pt 32pt 24pt; text-align:center; vertical-align:bottom;">
+                   ${coverLogoHtml}
+                 </td>
+               </tr>
+             </table>`;
+
+        // Extract exact inner pages directly from the DOM (guarantees 100% verbatim text)
+        const innerPages = document.querySelectorAll('.inner-page');
+        const page2Html = innerPages[0] ? buildWordInnerContent(innerPages[0], bodyFont, uiFont) : '';
+        const page3Html = innerPages[1] ? buildWordInnerContent(innerPages[1], bodyFont, uiFont) : '';
+        const page4Html = innerPages[2] ? buildWordInnerContent(innerPages[2], bodyFont, uiFont) : '';
+
+        const wordDocument = `
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40"
+      dir="rtl" lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <title>کارنامه پیش‌بینی‌های اکونومیست در سال ۲۰۲۶</title>
+  <!--[if gte mso 9]>
+  <xml>
+    <w:WordDocument>
+      <w:View>Print</w:View>
+      <w:Zoom>100</w:Zoom>
+      <w:DoNotOptimizeForBrowser/>
+    </w:WordDocument>
+  </xml>
+  <![endif]-->
+  <style>
+    @page SectionCover {
+      size: 210mm 297mm;
+      mso-page-orientation: portrait;
+      margin: 0mm 0mm 0mm 0mm;
+      mso-header-margin: 0mm;
+      mso-footer-margin: 0mm;
+    }
+    div.SectionCover { page: SectionCover; }
+
+    @page SectionInner {
+      size: 210mm 297mm;
+      mso-page-orientation: portrait;
+      margin: 9mm 15mm 9mm 15mm;
+      mso-header-margin: 4mm;
+      mso-footer-margin: 4mm;
+    }
+    div.SectionInner { page: SectionInner; }
+
+    body {
+      font-family: ${bodyFont};
+      direction: rtl;
+      text-align: right;
+      color: #222B33;
+      margin: 0;
+      padding: 0;
+    }
+    table {
+      border-collapse: collapse;
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    }
+    p {
+      margin-top: 0;
+      direction: rtl;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== PAGE 1: COVER ===== -->
+  <div class="SectionCover">
+    ${coverHtml}
+  </div>
+
+  <br clear="all" style="page-break-before:always; mso-break-type:section-break;" />
+
+  <!-- ===== PAGES 2, 3, 4: INNER REPORT ===== -->
+  <div class="SectionInner">
+
+    <!-- PAGE 2 -->
+    ${buildWordAccentBar()}
+    <table width="100%" dir="rtl" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; border-bottom:2pt solid #33486E; margin-bottom:2pt;">
+      <tr>
+        <td style="padding:0 0 8pt 8pt; vertical-align:middle; text-align:right;">
+          <div style="font-family:${uiFont}; font-size:11pt; font-weight:bold; color:#33486E; margin-bottom:2pt;">اتاق بازرگانی، صنایع، معادن و کشاورزی کرمان</div>
+          <div style="font-family:${uiFont}; font-size:9pt; font-weight:bold; color:#566370;">مرکز مطالعات و پژوهش‌های اقتصادی</div>
+        </td>
+        <td width="225" style="width:168pt; padding:0 10pt 8pt 0; border-right:2.5pt solid #CC141B; vertical-align:middle; text-align:left;">
+          <div style="font-family:${uiFont}; font-size:7.8pt; font-weight:bold; color:#CC141B; margin-bottom:2pt;">گزارش ارزیابی | ویژه سال ۲۰۲۶</div>
+          <div style="font-family:${uiFont}; font-size:9pt; font-weight:bold; color:#16252E;">کارنامه پیش‌بینی‌های اکونومیست در سال ۲۰۲۶</div>
+        </td>
+      </tr>
+    </table>
+    <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%; border-collapse:collapse; margin-bottom:12pt;">
+      <tr><td bgcolor="#CC141B" style="height:1pt; background-color:#CC141B; font-size:1pt; line-height:1pt;">&nbsp;</td></tr>
+    </table>
+    ${page2Html}
+    ${buildWordFooter('۲', uiFont)}
+
+    <br clear="all" style="page-break-before:always;" />
+
+    <!-- PAGE 3 -->
+    ${buildWordAccentBar()}
+    ${buildWordRunningHeader(uiFont, '8pt')}
+    ${page3Html}
+    ${buildWordFooter('۳', uiFont)}
+
+    <br clear="all" style="page-break-before:always;" />
+
+    <!-- PAGE 4 -->
+    ${buildWordAccentBar()}
+    ${buildWordRunningHeader(uiFont)}
+    ${page4Html}
+    ${buildWordFooter('۴', uiFont)}
+
+  </div>
+
+</body>
+</html>`;
+
+        const blob = new Blob(['\ufeff', wordDocument], {
+          type: 'application/msword;charset=utf-8'
+        });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'کارنامه_پیش‌بینی‌های_اکونومیست_۲۰۲۶.doc';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+        showToast('فایل Word (.doc) با صفحه‌آرایی جدید ۴صفحه‌ای، تصاویر روی جلد و پاورقی دانلود شد.', true, 6000);
+      } catch (err) {
+        showToast('دانلود در این پنجره محدود شده است. لطفاً کد را با پسوند .html ذخیره و در Chrome/Edge باز کنید.', false, 6500);
+      } finally {
+        if (wordBtn) {
+          wordBtn.disabled = false;
+          wordBtn.style.opacity = '1';
+          if (originalBtnHtml) wordBtn.innerHTML = originalBtnHtml;
+        }
+      }
+    }
+
+    // ================= INITIALIZE & LISTENERS =================
+    window.addEventListener('load', scalePagesToViewport);
+    window.addEventListener('resize', scalePagesToViewport);
+    // Run immediately in case DOM is already loaded inside iframe
+    scalePagesToViewport();
+  </script>
+</body>
+</html>
